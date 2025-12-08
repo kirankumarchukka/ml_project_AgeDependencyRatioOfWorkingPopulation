@@ -60,3 +60,6 @@ This project analyzes and predicts the age dependency ratio of the working popul
 *   Model achieved RMSE = 1.32, MAE = 0.94, and R² = 0.99, showing excellent predictive performance compared to the baseline RMSE of 16.59.
 *   The model explains 99% of the variance, indicating a strong fit.
 *   Key insight: Predictions are highly accurate, with very low error compared to baseline.
+
+## Blog post
+* https://medium.com/@chukka.kirankumar111/age-dependency-ratio-a-machine-learning-case-study-86db5ed5e8ac
